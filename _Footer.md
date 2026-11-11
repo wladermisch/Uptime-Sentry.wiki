@@ -1,0 +1,1 @@
+[Download](https://github.com/wladermisch/Uptime-Sentry/releases/latest) · [Report a problem](https://github.com/wladermisch/Uptime-Sentry/issues/new/choose) · [Source](https://github.com/wladermisch/Uptime-Sentry)
