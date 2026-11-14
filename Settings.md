@@ -7,7 +7,7 @@
 | Setting | Meaning |
 |---|---|
 | **Start Uptime Sentry when Windows starts** | Launch on sign-in |
-| **Check for updates automatically** | Look for a new GitHub release on startup |
+| **Check for updates automatically** | Look for a new GitHub release at startup and every 12 hours and show it under the bell. Off unless you turned it on during setup or here |
 
 ## Alerts
 

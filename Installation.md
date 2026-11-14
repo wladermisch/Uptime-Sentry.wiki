@@ -24,7 +24,7 @@ The desktop window starts the monitoring service (a small Java backend) in the b
 
 ## Update
 
-- **About → Updates** checks GitHub for a newer release. Turn on **Check for updates automatically** in [[Settings]] to be told on startup.
+- **About → Updates** checks GitHub for a newer release. The setup assistant asks whether Uptime Sentry may also check by itself (at startup and every 12 hours); a newer version then appears under the bell. You can change this later in [[Settings]].
 - To update, download the new installer and run it over the existing installation. Your targets, history and settings stay where they are.
 - Make a backup first if you want to be safe: **Settings → Data → Backup → Export…** (see [[Settings]]).
 

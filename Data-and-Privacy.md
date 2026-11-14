@@ -9,7 +9,7 @@ Uptime Sentry has **no account, no cloud service and no telemetry**. Everything 
 | Your checks | The targets you added | Every check interval |
 | Outage and report emails | Your own mail server | Only if you set one up |
 | Webhooks | The URLs you added | Only on the events you picked |
-| Update check | `api.github.com` (latest release) | When you open **About → Updates**, or on startup if *Check for updates automatically* is on |
+| Update check | `api.github.com` (latest release) | When you open **About → Updates**, or at startup and every 12 hours if you turned on *Check for updates automatically* (off unless you choose it during setup or in Settings) |
 | Status page | Devices on your network | Only if network sharing is on |
 | Network discovery | Your own private network | Only when you start a search |
 
